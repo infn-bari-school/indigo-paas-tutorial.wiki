@@ -45,5 +45,18 @@
    $ export IAM_CLIENT_ID=xxxx
    $ export IAM_CLIENT_SECRET=xxxx 
    $ ./bin/get-iam-access-token.sh
+   <pre>   
+   
+2. Download and run the Orchestrator CLI *orchent*:   
+   
+   <pre>   
+   # docker pull marica/orchent
+   </pre>
+
+   Then you can configure the following alias:
    <pre>
+   export ORCHENT_URL="https://orchestrator01-indigo.cloud.ba.infn.it:443/orchestrator" 
+   alias orchent='docker run --rm -e ORCHENT_TOKEN=$ORCHENT_TOKEN -e ORCHENT_URL=$ORCHENT_URL -v $PWD:/data 
+   marica/orchent'
+   </pre>
  
