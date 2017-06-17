@@ -1,6 +1,6 @@
 # **Welcome to the indigo-paas-tutorial wiki!**
 
-# Create a docker image for your job including oneclient
+## Create a docker image for your job including oneclient
 
 1. Create a new repository on github   
    
@@ -28,13 +28,22 @@
    
    Trigger the build from the tab 'Build Settings'
 
-3. Prepare the script to run your job   
+## Prepare the TOSCA template for your job
+
+1. Prepare the script to run your job   
    
    See an example here: 
 
-4. Prepare the TOSCA template   
+2. Prepare the TOSCA template   
    
    See an example [here](https://github.com/infn-bari-school/indigo-paas-tutorial/blob/master/templates/emso_job.yaml)
 
+## Submit your job to INDIGO orchestrator
 
+1. Get IAM token   
+   <pre>   
+   $ export IAM_CLIENT_ID=xxxx
+   $ export IAM_CLIENT_SECRET=xxxx 
+   $ ./bin/get-iam-access-token.sh
+   <pre>
  
