@@ -47,7 +47,7 @@
    $ export IAM_CLIENT_ID=xxxx
    $ export IAM_CLIENT_SECRET=xxxx 
    $ ./bin/get-iam-access-token.sh
-   <pre>   
+   </pre>   
    The script returns the IAM access token.  
  
    Export the environment variable `IAM_ACCESS_TOKEN`:   
