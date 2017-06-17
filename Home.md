@@ -71,5 +71,10 @@
    Test the orchent:   
    <pre>
    # orchent --help
+   </pre>   
+   
+3. Submit your template   
+   
+   <pre>
+   orchent depcreate /data/emso_job.yaml '{"input_onedata_token": "******","output_onedata_token": "****","input_onedata_providers": "oneprovider2.cloud.ba.infn.it","output_onedata_providers": "oneprovider2.cloud.ba.infn.it","input_onedata_space": "demo","output_onedata_space": "demo","input_path": "test/input","output_path": "test/output","output_filenames": "cum_e.out,Rplots.pdf","cpus": "1","mem": "1024 MB","docker_image": "marica/test","N": "10"}'
    </pre>
-
