@@ -24,4 +24,17 @@
    ENV AUTHENTICATION=token
    ENV NO_CHECK_CERTIFICATE=true
    </pre>
+2. Create the automated build in Docker Hub   
+   
+   Trigger the build from the tab 'Build Settings'
 
+3. Prepare the script to run your job   
+   
+   See an example here: 
+
+4. Prepare the TOSCA template   
+   
+   See an example here: 
+
+
+ 
