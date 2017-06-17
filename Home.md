@@ -65,8 +65,7 @@
    <pre>
    export ORCHENT_TOKEN=$IAM_ACCESS_TOKEN
    export ORCHENT_URL="https://orchestrator01-indigo.cloud.ba.infn.it:443/orchestrator" 
-   alias orchent='docker run --rm -e ORCHENT_TOKEN=$ORCHENT_TOKEN -e ORCHENT_URL=$ORCHENT_URL -v $PWD:/data 
-   marica/orchent'
+   alias orchent='docker run --rm -e ORCHENT_TOKEN=$ORCHENT_TOKEN -e ORCHENT_URL=$ORCHENT_URL -v $PWD:/data marica/orchent'
    </pre>
  
    Test the orchent:   
