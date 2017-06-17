@@ -97,5 +97,5 @@
 
 4. Monitor your job execution   
    <pre>
-   orchent depshow <UUID>
+   orchent depshow \<UUID\>
    </pre>
