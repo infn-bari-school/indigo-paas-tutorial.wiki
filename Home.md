@@ -41,7 +41,8 @@
 
 ## Submit your job to INDIGO orchestrator
 
-1. Get a IAM access token. You can use this [script](https://github.com/infn-bari-school/indigo-paas-tutorial/blob/master/bin/get-iam-access-token.sh)    
+1. Get a IAM access token. You can use this [script](https://github.com/infn-bari-school/indigo-paas-tutorial/blob/master/bin/get-iam-access-token.sh)   
+   Note: the script needs `jq` installed on the machine 
    <pre>   
    $ export IAM_CLIENT_ID=xxxx
    $ export IAM_CLIENT_SECRET=xxxx 
