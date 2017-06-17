@@ -95,4 +95,7 @@
        template [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/654f99a6-135f-4048-8964-fd3f01ac7a68/template]
    </pre>
 
-
+4. Monitor your job execution   
+   <pre>
+   orchent depshow <UUID>
+   </pre>
