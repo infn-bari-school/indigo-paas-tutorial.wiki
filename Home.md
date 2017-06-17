@@ -34,7 +34,7 @@
 
 4. Prepare the TOSCA template   
    
-   See an example here: [template yaml](https://github.com/infn-bari-school/indigo-paas-tutorial/blob/master/templates/emso_job.yaml)
+   See an example [here](https://github.com/infn-bari-school/indigo-paas-tutorial/blob/master/templates/emso_job.yaml)
 
 
  
