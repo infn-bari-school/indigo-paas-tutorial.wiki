@@ -77,4 +77,22 @@
    
    <pre>
    orchent depcreate /data/emso_job.yaml '{"input_onedata_token": "******","output_onedata_token": "****","input_onedata_providers": "oneprovider2.cloud.ba.infn.it","output_onedata_providers": "oneprovider2.cloud.ba.infn.it","input_onedata_space": "demo","output_onedata_space": "demo","input_path": "test/input","output_path": "test/output","output_filenames": "cum_e.out,Rplots.pdf","cpus": "1","mem": "1024 MB","docker_image": "marica/test","N": "10"}'
+   </pre>   
+   
+   The output is like this:   
+   <pre>
+   Deployment [654f99a6-135f-4048-8964-fd3f01ac7a68]:
+     status: CREATE_IN_PROGRESS
+     creation time: 2017-06-17T15:10+0000
+     update time: 2017-06-17T15:10+0000
+     callback: 
+     status reason: 
+     outputs: 
+     {}
+     links:
+       self [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/654f99a6-135f-4048-8964-fd3f01ac7a68]
+       resources [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/654f99a6-135f-4048-8964-fd3f01ac7a68/resources]
+       template [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/654f99a6-135f-4048-8964-fd3f01ac7a68/template]
    </pre>
+
+
