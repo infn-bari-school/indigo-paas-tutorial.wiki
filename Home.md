@@ -1,5 +1,3 @@
-# **Welcome to the indigo-paas-tutorial wiki!**   
-   
 # Execution of application through Chronos
    
 ## Create a docker image for your job including oneclient
