@@ -1,5 +1,6 @@
 # **Welcome to the indigo-paas-tutorial wiki!**   
    
+# Execution of application through Chronos
    
 ## Create a docker image for your job including oneclient
 
@@ -104,4 +105,51 @@
 4. Monitor your job execution   
    <pre>
    orchent depshow < UUID >
+   </pre>
+
+## Deployment of long running service through Marathon
+
+1. Prepare the TOSCA template
+   See an example [here](https://github.com/infn-bari-school/indigo-paas-tutorial/blob/master/templates/msql.yaml)
+
+3. Submit your template    
+   <pre>   
+   orchent depcreate /data/mysql.yaml '{}'
+   </pre>
+   
+   Output:
+   <pre>
+   Deployment [21a16b6d-6729-4502-8e8c-a47d9049988b]:
+    status: CREATE_IN_PROGRESS
+    creation time: 2017-06-19T19:59+0000
+    update time: 2017-06-19T19:59+0000
+    callback: 
+    status reason: 
+    outputs: 
+    {}
+    links:
+      self [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/21a16b6d-6729-4502-8e8c-a47d9049988b]
+      resources [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/21a16b6d-6729-4502-8e8c-a47d9049988b/resources]
+      template [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/21a16b6d-6729-4502-8e8c-a47d9049988b/template]
+   </pre>   
+
+4. Monitor the deployment    
+   <pre>
+   orchent depshow < UUID >
+   </pre>   
+
+   When the deployment is finalized, you will see the following output:
+   <pre>
+   Deployment [21a16b6d-6729-4502-8e8c-a47d9049988b]:
+    status: CREATE_COMPLETE
+    creation time: 2017-06-19T19:59+0000
+    update time: 2017-06-19T19:59+0000
+    callback: 
+    status reason: 
+    outputs: 
+    {}
+    links:
+      self [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/21a16b6d-6729-4502-8e8c-a47d9049988b]
+      resources [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/21a16b6d-6729-4502-8e8c-a47d9049988b/resources]
+      template [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/21a16b6d-6729-4502-8e8c-a47d9049988b/template]
    </pre>
