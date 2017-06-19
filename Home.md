@@ -57,15 +57,21 @@
  
 2. Download and run the Orchestrator CLI *orchent*:   
    
-   <pre>   
-   # docker pull marica/orchent
+   <pre>
+   wget https://github.com/indigo-dc/orchent/releases/download/0.4.0/orchent_container_0.4.0.tar
+   
+   docker load --input orchent_container_0.4.0.tar
+   Output:
+   5f649f8aedb9: Loading layer [==================================================>] 8.041 MB/8.041 MB
+   5346a4243f43: Loading layer [==================================================>] 446.5 kB/446.5 kB
+   
    </pre>
 
    Then you can configure the following alias:
    <pre>
    export ORCHENT_TOKEN=$IAM_ACCESS_TOKEN
    export ORCHENT_URL="https://orchestrator01-indigo.cloud.ba.infn.it:443/orchestrator" 
-   alias orchent='docker run --rm -e ORCHENT_TOKEN=$ORCHENT_TOKEN -e ORCHENT_URL=$ORCHENT_URL -v $PWD:/data marica/orchent'
+   alias orchent='docker run --rm -e ORCHENT_TOKEN=$ORCHENT_TOKEN -e ORCHENT_URL=$ORCHENT_URL -v $PWD:/data orchent:0.4.0'
    </pre>
  
    Test the orchent:   
