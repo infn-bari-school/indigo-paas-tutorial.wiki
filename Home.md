@@ -7,7 +7,7 @@
    
    Write the following **Dockerfile**   
    <pre>
-   FROM ubuntu:14.04
+   FROM ubuntu:16.04
    MAINTAINER Marica Antonacci <marica.antonacci@gmail.com>
    LABEL description="Container image to run R scripts"
    RUN apt-get update -y
