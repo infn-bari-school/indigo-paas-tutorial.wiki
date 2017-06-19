@@ -151,3 +151,5 @@
       resources [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/21a16b6d-6729-4502-8e8c-a47d9049988b/resources]
       template [https://orchestrator01-indigo.cloud.ba.infn.it/orchestrator/deployments/21a16b6d-6729-4502-8e8c-a47d9049988b/template]
    </pre>
+
+5. Access the deployed service through the cluster VIP and the service port specified in the template.
