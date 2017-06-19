@@ -1,4 +1,4 @@
-# Execution of application through Chronos
+# Execution of applications through Chronos
    
 ## Create a docker image for your job including oneclient
 
